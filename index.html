@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Diet Prescription Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Diet Form</h1>
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br>
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" required>
+                <br>
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">--Select--</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="other">Other</option>
+                </select>
+                <br>
+                <label for="height">Height (cm):</label>
+                <input type="number" id="height" name="height" required>
+                <br>
+                <label for="weight">Weight (kg):</label>
+                <input type="number" id="weight" name="weight" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Medical History</legend>
+                <label for="medical">Known Medical Conditions:</label>
+                <textarea id="medical" name="medical" rows="3"></textarea>
+                <br>
+                <label for="medications">Current Medications:</label>
+                <textarea id="medications" name="medications" rows="3"></textarea>
+                <br>
+                <label for="allergies">Food Allergies or Sensitivities:</label>
+                <input type="text" id="allergies" name="allergies">
+            </fieldset>
+
+            <fieldset>
+                <legend>Dietary Habits</legend>
+                <label for="meals">How many meals per day?</label>
+                <input type="number" id="meals" name="meals">
+                <br>
+                <label for="diet-type">Preferred Diet Type:</label>
+                <select id="diet-type" name="diet-type">
+                    <option value="">--Select--</option>
+                    <option value="vegetarian">Vegetarian</option>
+                    <option value="non-vegetarian">Non-Vegetarian</option>
+                    <option value="vegan">Vegan</option>
+                    <option value="others">Others</option>
+                </select>
+                <br>
+                <label for="goals">Primary Goal (e.g., weight loss, muscle gain, etc.):</label>
+                <input type="text" id="goals" name="goals">
+            </fieldset>
+
+            <fieldset>
+                <legend>Activity & Lifestyle</legend>
+                <label for="activity-level">Activity Level:</label>
+                <select id="activity-level" name="activity-level">
+                    <option value="">--Select--</option>
+                    <option value="light">Lightly Active</option>
+                    <option value="moderate">Moderately Active</option>
+                    <option value="active">Very Active</option>
+                    <option value="athlete">Athlete</option>
+                </select>
+                <br>
+                <label for="work">Occupation Type:</label>
+                <select id="work" name="work">
+                    <option value="">--Select--</option>
+                    <option value="desk">Desk Job</option>
+                    <option value="field">Field Work</option>
+                    <option value="manual">Manual Labor</option>
+                    <option value="student">Student</option>
+                </select>
+                <br>
+                <label for="sleep">Average Sleep Hours:</label>
+                <input type="number" id="sleep" name="sleep">
+            </fieldset>
+
+            <fieldset>
+                <legend>Meal Timing Preference</legend>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Meal</th>
+                            <th>Preferred Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Breakfast</td>
+                            <td><input type="time" name="breakfast-time"></td>
+                        </tr>
+                        <tr>
+                            <td>Lunch</td>
+                            <td><input type="time" name="lunch-time"></td>
+                        </tr>
+                        <tr>
+                            <td>Dinner</td>
+                            <td><input type="time" name="dinner-time"></td>
+                        </tr>
+                        <tr>
+                            <td>Snacks</td>
+                            <td><input type="time" name="snack-time"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </fieldset>
+
+            <button type="submit">Submit Form</button>
+            
+            <section class="habits-section">
+            <h2>Examples of Good and Bad Habits</h2>
+            <div class="habit-gallery">
+                <div class="habit-card">
+                    <img src="https://static.vecteezy.com/system/resources/previews/010/438/223/non_2x/healthy-food-in-circle-vector.jpg" alt="Healthy Eating">
+                    <p>✔ Healthy Eating</p>
+                </div>
+                <div class="habit-card">
+                    <img src="https://www.shutterstock.com/image-vector/happy-cute-little-kid-doing-600nw-1766338517.jpg" alt="Regular Exercise">
+                    <p>✔ Regular Exercise</p>
+                </div>
+                <div class="habit-card">
+                    <img src="https://cdn.vectorstock.com/i/1000v/26/04/no-smoking-sign-vector-4252604.jpg" alt="Smoking">
+                    <p>✘ Smoking</p>
+                </div>
+                <div class="habit-card">
+                    <img src="https://www.shutterstock.com/image-vector/stop-eating-junk-food-prohibited-260nw-2419543125.jpg" alt="Junk Food">
+                    <p>✘ Junk Food</p>
+                </div>
+            </div>
+        </section>
+
+            
+        </form>
+
+        <footer>
+            <div class="author">
+                <p>Form Created by Swarna Dharshini</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
